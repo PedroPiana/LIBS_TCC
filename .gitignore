@@ -1,0 +1,25 @@
+# Dados (dataset_adulterados.dat tem ~215 MB, acima do limite de 100 MB do GitHub)
+/dataset/
+
+# Modelos treinados (regerados pelo notebooks/nested_cv.ipynb)
+*.joblib
+
+# Notebook artifacts
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Common local tooling files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
